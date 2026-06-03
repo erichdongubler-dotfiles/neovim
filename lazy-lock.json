@@ -35,6 +35,7 @@
   "nvim-tree.lua": { "branch": "master", "commit": "017a2e40d926b3a7f6683400696d53a0fdd23a54" },
   "nvim-web-devicons": { "branch": "master", "commit": "a4ae0b8c865d28e45eb364168ec0548cc54ab82b" },
   "php.vim": { "branch": "master", "commit": "930aec5c7026297a6630bd2940c08c5ff552cf2a" },
+  "quadlet-lsp.nvim": { "branch": "main", "commit": "a8125999000861dc08be7f37093e6699c514fb57" },
   "rust.vim": { "branch": "main", "commit": "2beee60144703b574fd95adaa07e0dfd83e71006" },
   "smear-cursor.nvim": { "branch": "main", "commit": "ddd99b36308bcbe67c507e388423d779107f2bd5" },
   "snacks.nvim": { "branch": "main", "commit": "c3c86b1f7bd0b5da81f04d6a36b137ae50f2f44e" },
