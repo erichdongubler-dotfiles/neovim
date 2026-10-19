@@ -30,6 +30,7 @@
   "neoconf.nvim": { "branch": "main", "commit": "28ead59346c8d832d17e5eba2ef164a9e2232ec9" },
   "nushell-syntax-vim": { "branch": "main", "commit": "f737f3c52753abe18472c2883bc354bbf6bb88cf" },
   "nvim-autopairs": { "branch": "master", "commit": "3172f40c16563db871a58f20d205c710ad782311" },
+  "nvim-lsp-file-operations": { "branch": "master", "commit": "a7ac3f9c828c12ec022551a757217759c0d7f97c" },
   "nvim-lspconfig": { "branch": "master", "commit": "06aa01dd2fbc5ae0b0da17789c04d1a2c793e731" },
   "nvim-tree.lua": { "branch": "master", "commit": "63b7330372413763319678e97cd8fba525d64994" },
   "nvim-web-devicons": { "branch": "master", "commit": "55ded669f2adc8bbf486a2f1a4c27e25d67f0e5e" },
