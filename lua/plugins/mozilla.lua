@@ -30,7 +30,7 @@ return {
 					luasnip.insert_node(1, "???????"),
 					luasnip.text_node(" - "),
 					luasnip.insert_node(2, "TODO"),
-					luasnip.text_node(" r=#webgpu-reviewers!"),
+					luasnip.text_node(" r=#gfx-webgpu-reviewers!"),
 				}),
 			}
 			for _, ft in pairs(cvs_filetypes) do
