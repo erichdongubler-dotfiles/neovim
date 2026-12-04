@@ -1,6 +1,5 @@
-vim.opt.formatoptions:remove({
-	"t", -- Disable hard breaks at textwidth boundary
-})
+-- Disable hard breaks at textwidth boundary
+vim.opt.formatoptions:remove("t")
 -- Show soft-wrapped text with extra indent of 2 spaces
 vim.opt.breakindentopt = { "shift:2" }
 vim.opt.showbreak = "->"
@@ -30,7 +29,8 @@ noremap("n", "<Leader><S-Tab>", bind_fuse(toggle_word_wrap, true))
 
 -- TODO: only do this once?
 vim.opt.colorcolumn = "+1"
-vim.opt.formatoptions = vim.opt.formatoptions - { "l" } + { "t" }
+vim.opt.formatoptions:remove("l")
+vim.opt.formatoptions:append("t")
 vim.opt.textwidth = 100
 
 function set_row_limit(textwidth)

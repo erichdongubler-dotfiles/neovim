@@ -1,7 +1,8 @@
 -- TODO: Fix `cgg` not working as expected
 
 -- Set default keyword character group
-vim.opt.iskeyword:remove({ ".", "#" })
+vim.opt.iskeyword:remove(".")
+vim.opt.iskeyword:remove("#")
 
 --   Add some common line-ending shortcuts
 local append_chars = function(sequence)
