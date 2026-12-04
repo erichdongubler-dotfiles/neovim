@@ -234,7 +234,8 @@ return {
 	},
 
 	{
-		"numToStr/Comment.nvim",
+		"faergeek/Comment.nvim",
+		branch = "nvim-0.12-compatibility",
 		opts = {},
 	},
 
