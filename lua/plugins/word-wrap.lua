@@ -4,19 +4,19 @@ vim.opt.formatoptions:remove("t")
 vim.opt.breakindentopt = { "shift:2" }
 vim.opt.showbreak = "->"
 
-function word_wrap_opts_namespace(global)
+local word_wrap_opts_namespace = function(global)
 	return global and vim.o or vim.wo
 end
 
-function toggle_word_wrap(global)
-	set_word_wrap(not word_wrap_opts_namespace(global).wrap, global)
-end
-
-function set_word_wrap(enabled, global)
+local set_word_wrap = function(enabled, global)
 	local opts_namespace = word_wrap_opts_namespace(global)
 	opts_namespace.breakindent = enabled
 	opts_namespace.linebreak = enabled
 	opts_namespace.wrap = enabled
+end
+
+local toggle_word_wrap = function(global)
+	set_word_wrap(not word_wrap_opts_namespace(global).wrap, global)
 end
 
 set_word_wrap(false, true)
@@ -33,7 +33,7 @@ vim.opt.formatoptions:remove("l")
 vim.opt.formatoptions:append("t")
 vim.opt.textwidth = 100
 
-function set_row_limit(textwidth)
+local set_row_limit = function(textwidth)
 	vim.bo.textwidth = textwidth
 end
 
